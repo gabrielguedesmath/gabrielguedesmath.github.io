@@ -1,0 +1,557 @@
+# Content of gabrielguedesmath.github.io, in four languages.
+# Edit this file, then run:  python3 _src/build.py
+#
+# A plain string is the same in every language (titles in their original
+# language, authors, journal data). A field written as  key.en / key.pt /
+# key.es / key.fr  is translated; the build stops if any of the four is missing.
+# Strings may contain simple HTML (<i>, <sup>, <a href>).
+
+[languages.en]
+name = 'English'
+nav = 'Language'
+description = 'Gabriel Guedes, mathematician at UFRPE (Recife, Brazil). Enumerative algebraic geometry, number theory, combinatorics.'
+figure = 'A cone over a conic, drawn with its vertex'
+
+[languages.pt]
+name = 'Português'
+nav = 'Idioma'
+description = 'Gabriel Guedes, matemático na UFRPE (Recife, Brasil). Geometria algébrica enumerativa, teoria dos números, combinatória.'
+figure = 'Um cone sobre uma cônica, desenhado com seu vértice'
+
+[languages.es]
+name = 'Español'
+nav = 'Idioma'
+description = 'Gabriel Guedes, matemático en la UFRPE (Recife, Brasil). Geometría algebraica enumerativa, teoría de números, combinatoria.'
+figure = 'Un cono sobre una cónica, dibujado con su vértice'
+
+[languages.fr]
+name = 'Français'
+nav = 'Langue'
+description = "Gabriel Guedes, mathématicien à l'UFRPE (Recife, Brésil). Géométrie algébrique énumérative, théorie des nombres, combinatoire."
+figure = 'Un cône sur une conique, dessiné avec son sommet'
+
+[identity]
+name = 'Gabriel Guedes'
+post.en = '<strong>Associate Professor</strong><br/>Department of Mathematics<br/>Universidade Federal Rural de Pernambuco (UFRPE)<br/>Recife, Brazil'
+post.pt = '<strong>Professor Associado</strong><br/>Departamento de Matemática<br/>Universidade Federal Rural de Pernambuco (UFRPE)<br/>Recife, Brasil'
+post.es = '<strong>Profesor Asociado</strong><br/>Departamento de Matemática<br/>Universidade Federal Rural de Pernambuco (UFRPE)<br/>Recife, Brasil'
+post.fr = '<strong>Professeur associé</strong><br/>Département de mathématiques<br/>Universidade Federal Rural de Pernambuco (UFRPE)<br/>Recife, Brésil'
+email.user = 'gabriel.guedes'   # shown by a script, never as plain text
+email.domain = 'ufrpe.br'
+
+[[identity.profiles]]
+key = 'ORCID'
+label = '0009-0008-8793-5250'
+url = 'https://orcid.org/0009-0008-8793-5250'
+
+[[identity.profiles]]
+key = 'Scholar'
+label = 'XVkKvGEAAAAJ'
+url = 'https://scholar.google.com/citations?user=XVkKvGEAAAAJ'
+
+[[identity.profiles]]
+key = 'zbMATH'
+label = 'guedes.gabriel-araujo'
+url = 'https://zbmath.org/authors/guedes.gabriel-araujo'
+
+[[identity.profiles]]
+key = 'arXiv'
+label = 'guedes_g_1'
+url = 'https://arxiv.org/a/guedes_g_1.html'
+
+[[identity.profiles]]
+key = 'Lattes'
+label = '6087142765405339'
+url = 'http://lattes.cnpq.br/6087142765405339'
+
+[[identity.profiles]]
+key = 'RG'
+label = 'ResearchGate'
+url = 'https://www.researchgate.net/profile/Gabriel-Guedes'
+
+# ---------------------------------------------------------------- sections
+
+[[sections]]
+id = 'about'
+heading.en = 'About'
+heading.pt = 'Sobre'
+heading.es = 'Presentación'
+heading.fr = 'Présentation'
+
+[[sections.paragraphs]]
+lede = true
+text.en = 'I am a mathematician at UFRPE, in Recife. I work in enumerative algebraic geometry and in number theory, and I write for students who are training for mathematical olympiads.'
+text.pt = 'Sou matemático na UFRPE, no Recife. Trabalho com geometria algébrica enumerativa e teoria dos números, e escrevo para estudantes que se preparam para olimpíadas de matemática.'
+text.es = 'Soy matemático en la UFRPE, en Recife. Trabajo en geometría algebraica enumerativa y en teoría de números, y escribo para estudiantes que se preparan para olimpiadas de matemática.'
+text.fr = "Je suis mathématicien à l'UFRPE, à Recife. Je travaille en géométrie algébrique énumérative et en théorie des nombres, et j'écris pour les élèves qui se préparent aux olympiades de mathématiques."
+
+[[sections.paragraphs]]
+text.en = "My doctoral thesis (UFPE, 2014) counts varieties in projective symplectic spaces: involutive varieties and contact loci, with degrees computed through Segre classes and Bott's residue formula. Since then my interests have widened to congruences for binomial coefficients, Diophantine problems, arithmetic topologies on the integers and enumerative combinatorics."
+text.pt = 'Minha tese de doutorado (UFPE, 2014) conta variedades em espaços simpléticos projetivos: variedades involutivas e lugares de contato, com graus calculados por classes de Segre e pela fórmula de resíduos de Bott. Desde então meus interesses se ampliaram para congruências de coeficientes binomiais, problemas diofantinos, topologias aritméticas nos inteiros e combinatória enumerativa.'
+text.es = 'Mi tesis doctoral (UFPE, 2014) cuenta variedades en espacios simplécticos proyectivos: variedades involutivas y lugares de contacto, con grados calculados mediante clases de Segre y la fórmula de residuos de Bott. Desde entonces mis intereses se han ampliado a las congruencias de coeficientes binomiales, los problemas diofánticos, las topologías aritméticas en los enteros y la combinatoria enumerativa.'
+text.fr = 'Ma thèse de doctorat (UFPE, 2014) compte des variétés dans les espaces symplectiques projectifs : variétés involutives et lieux de contact, avec des degrés calculés au moyen des classes de Segre et de la formule des résidus de Bott. Depuis, mes intérêts se sont élargis aux congruences de coefficients binomiaux, aux problèmes diophantiens, aux topologies arithmétiques sur les entiers et à la combinatoire énumérative.'
+
+[[sections]]
+id = 'education'
+heading.en = 'Education'
+heading.pt = 'Formação'
+heading.es = 'Formación'
+heading.fr = 'Formation'
+
+[[sections.items]]
+year = '2026'
+meta.en = 'Postdoctoral research, Graduate Program in Mathematics, Universidade Federal de Pernambuco, 2025–2026.'
+meta.pt = 'Pós-doutorado, Programa de Pós-Graduação em Matemática, Universidade Federal de Pernambuco, 2025–2026.'
+meta.es = 'Posdoctorado, Programa de Posgrado en Matemática, Universidade Federal de Pernambuco, 2025–2026.'
+meta.fr = 'Post-doctorat, Programme de troisième cycle en mathématiques, Universidade Federal de Pernambuco, 2025–2026.'
+
+[[sections.items]]
+year = '2014'
+meta.en = 'Ph.D. in Mathematics, Universidade Federal de Pernambuco.'
+meta.pt = 'Doutorado em Matemática, Universidade Federal de Pernambuco.'
+meta.es = 'Doctorado en Matemática, Universidade Federal de Pernambuco.'
+meta.fr = 'Doctorat en mathématiques, Universidade Federal de Pernambuco.'
+
+[[sections.items]]
+year = '2011'
+meta.en = 'Summer School in Analytic Number Theory and Diophantine Approximation, University of Ottawa.'
+meta.pt = 'Escola de verão em Teoria Analítica dos Números e Aproximação Diofantina, University of Ottawa.'
+meta.es = 'Escuela de verano en Teoría Analítica de Números y Aproximación Diofántica, University of Ottawa.'
+meta.fr = "École d'été en théorie analytique des nombres et approximation diophantienne, Université d'Ottawa."
+
+[[sections.items]]
+year = '2009'
+meta.en = 'M.Sc. in Mathematics, Universidade Federal de Minas Gerais.'
+meta.pt = 'Mestrado em Matemática, Universidade Federal de Minas Gerais.'
+meta.es = 'Maestría en Matemática, Universidade Federal de Minas Gerais.'
+meta.fr = 'Master en mathématiques, Universidade Federal de Minas Gerais.'
+
+[[sections.items]]
+year = '2006'
+meta.en = 'B.Sc. in Mathematics, Universidade Federal de Pernambuco.'
+meta.pt = 'Bacharelado em Matemática, Universidade Federal de Pernambuco.'
+meta.es = 'Grado en Matemática (Bacharelado), Universidade Federal de Pernambuco.'
+meta.fr = 'Licence en mathématiques (Bacharelado), Universidade Federal de Pernambuco.'
+
+[[sections]]
+id = 'research'
+heading.en = 'Research interests'
+heading.pt = 'Interesses de pesquisa'
+heading.es = 'Intereses de investigación'
+heading.fr = 'Thèmes de recherche'
+
+[[sections.areas]]
+name.en = 'Enumerative algebraic geometry'
+name.pt = 'Geometria algébrica enumerativa'
+name.es = 'Geometría algebraica enumerativa'
+name.fr = 'Géométrie algébrique énumérative'
+msc = 'MSC 14N10'
+what.en = 'Involutive varieties, contact and symplectic projective geometry, Segre classes, Bott residues.'
+what.pt = 'Variedades involutivas, geometria projetiva simplética e de contato, classes de Segre, resíduos de Bott.'
+what.es = 'Variedades involutivas, geometría proyectiva simpléctica y de contacto, clases de Segre, residuos de Bott.'
+what.fr = 'Variétés involutives, géométrie projective symplectique et de contact, classes de Segre, résidus de Bott.'
+
+[[sections.areas]]
+name.en = 'Number theory'
+name.pt = 'Teoria dos números'
+name.es = 'Teoría de números'
+name.fr = 'Théorie des nombres'
+msc = 'MSC 11A, 11D'
+what.en = "Binomial congruences, the converse of Wolstenholme's theorem, Giuga's conjecture, Wieferich primes, Diophantine problems."
+what.pt = 'Congruências binomiais, a recíproca do teorema de Wolstenholme, a conjectura de Giuga, primos de Wieferich, problemas diofantinos.'
+what.es = 'Congruencias binomiales, el recíproco del teorema de Wolstenholme, la conjetura de Giuga, primos de Wieferich, problemas diofánticos.'
+what.fr = 'Congruences binomiales, la réciproque du théorème de Wolstenholme, la conjecture de Giuga, nombres premiers de Wieferich, problèmes diophantiens.'
+
+[[sections.areas]]
+name.en = 'Arithmetic topologies'
+name.pt = 'Topologias aritméticas'
+name.es = 'Topologías aritméticas'
+name.fr = 'Topologies arithmétiques'
+msc = 'MSC 11B05'
+what.en = 'Topologies on the integers generated by arithmetic progressions, in the line of Golomb and Kirch.'
+what.pt = 'Topologias nos inteiros geradas por progressões aritméticas, na linha de Golomb e Kirch.'
+what.es = 'Topologías en los enteros generadas por progresiones aritméticas, en la línea de Golomb y Kirch.'
+what.fr = 'Topologies sur les entiers engendrées par des progressions arithmétiques, dans la lignée de Golomb et Kirch.'
+
+[[sections.areas]]
+name.en = 'Combinatorics'
+name.pt = 'Combinatória'
+name.es = 'Combinatoria'
+name.fr = 'Combinatoire'
+msc = 'MSC 05A15'
+what.en = 'Rook polynomials and permutations with restricted positions, with SageMath implementations.'
+what.pt = 'Polinômios de torre e permutações com posições restritas, com implementações em SageMath.'
+what.es = 'Polinomios de torre y permutaciones con posiciones restringidas, con implementaciones en SageMath.'
+what.fr = 'Polynômes de tours et permutations à positions restreintes, avec des implémentations en SageMath.'
+
+[[sections]]
+id = 'papers'
+heading.en = 'Papers'
+heading.pt = 'Trabalhos'
+heading.es = 'Trabajos'
+heading.fr = 'Travaux'
+
+[[sections.groups]]
+heading.en = 'Preprints'
+heading.pt = 'Preprints'
+heading.es = 'Preprints'
+heading.fr = 'Prépublications'
+
+[[sections.groups.items]]
+year = '2026'
+title = 'Hypersurfaces containing involutive cones in projective symplectic spaces'
+meta = 'G. A. Guedes.'
+[[sections.groups.items.links]]
+label = 'arXiv:2609.19427'
+url = 'https://arxiv.org/abs/2609.19427'
+after = ' [math.AG, math.SG]'
+
+[[sections.groups.items]]
+year = '2026'
+title = 'Structured solutions of prime-base binomial congruences'
+meta = 'G. A. Guedes, R. N. Machado Junior.'
+[[sections.groups.items.links]]
+label = 'arXiv:2606.30232'
+url = 'https://arxiv.org/abs/2606.30232'
+after = ' [math.NT, math.CO]'
+
+[[sections.groups]]
+heading.en = 'Journal articles'
+heading.pt = 'Artigos em periódicos'
+heading.es = 'Artículos en revistas'
+heading.fr = 'Articles de revues'
+
+[[sections.groups.items]]
+year = '2023'
+title = 'Perfect numbers, Wieferich primes and the solutions of <span class="binom"><span>2n</span><span>n</span></span> ≡ 2<sup>n</sup> (mod n)'
+meta = 'G. Guedes, R. Machado. <i>Notes on Number Theory and Discrete Mathematics</i> 29 (2023), no. 4, 705–712.'
+[[sections.groups.items.links]]
+label = 'doi:10.7546/nntdm.2023.29.4.705-712'
+url = 'https://doi.org/10.7546/nntdm.2023.29.4.705-712'
+[[sections.groups.items.links]]
+label = 'arXiv:2609.03091'
+url = 'https://arxiv.org/abs/2609.03091'
+[[sections.groups.items.links]]
+label = 'OEIS A084699'
+url = 'https://oeis.org/A084699'
+
+[[sections.groups.items]]
+year = '2023'
+title = 'Polinômios de torre e aplicações com implementações no SageMath'
+meta.en = 'R. N. Machado Junior, G. A. Guedes. <i>Revista Sergipana de Matemática e Educação Matemática</i> 8 (2023), 1–36. In Portuguese.'
+meta.pt = 'R. N. Machado Junior, G. A. Guedes. <i>Revista Sergipana de Matemática e Educação Matemática</i> 8 (2023), 1–36.'
+meta.es = 'R. N. Machado Junior, G. A. Guedes. <i>Revista Sergipana de Matemática e Educação Matemática</i> 8 (2023), 1–36. En portugués.'
+meta.fr = 'R. N. Machado Junior, G. A. Guedes. <i>Revista Sergipana de Matemática e Educação Matemática</i> 8 (2023), 1–36. En portugais.'
+[[sections.groups.items.links]]
+label = 'PDF'
+url = 'https://funes.uniandes.edu.co/wp-content/uploads/tainacan-items/32454/1597430/1795154566466442_Machado2023Polinomios.pdf'
+
+[[sections.groups.items]]
+year = '2023'
+title = 'Princípios combinatórios: bijeção, reflexão e os números de Catalan'
+meta.en = 'G. A. Guedes, R. N. Machado Junior. <i>Professor de Matemática Online</i> 11 (2023), no. 1, 175–193. Reprinted as a chapter in <i>Educação Matemática: tópicos atuais em pesquisa</i>, vol. 2, Editora Científica Digital, 2024, 118–143. In Portuguese.'
+meta.pt = 'G. A. Guedes, R. N. Machado Junior. <i>Professor de Matemática Online</i> 11 (2023), no. 1, 175–193. Republicado como capítulo em <i>Educação Matemática: tópicos atuais em pesquisa</i>, vol. 2, Editora Científica Digital, 2024, 118–143.'
+meta.es = 'G. A. Guedes, R. N. Machado Junior. <i>Professor de Matemática Online</i> 11 (2023), no. 1, 175–193. Republicado como capítulo en <i>Educação Matemática: tópicos atuais em pesquisa</i>, vol. 2, Editora Científica Digital, 2024, 118–143. En portugués.'
+meta.fr = 'G. A. Guedes, R. N. Machado Junior. <i>Professor de Matemática Online</i> 11 (2023), no. 1, 175–193. Repris comme chapitre dans <i>Educação Matemática: tópicos atuais em pesquisa</i>, vol. 2, Editora Científica Digital, 2024, 118–143. En portugais.'
+[[sections.groups.items.links]]
+label.en = 'PMO, volume 11'
+label.pt = 'PMO, volume 11'
+label.es = 'PMO, volumen 11'
+label.fr = 'PMO, volume 11'
+url = 'https://pmo.sbm.org.br/volumes-anteriores/'
+
+[[sections.groups]]
+heading.en = 'Books and lecture notes'
+heading.pt = 'Livros e notas de curso'
+heading.es = 'Libros y notas de curso'
+heading.fr = 'Livres et notes de cours'
+
+[[sections.groups.items]]
+year = '2013'
+title = 'Aritmética linear'
+meta.en = 'R. Gondim, G. Guedes, E. Naziazeno, B. Mourão. UNICAMP/IMECC, Campinas, 79 pp. Notes of the short course given at the VI Bienal da SBM. In Portuguese.'
+meta.pt = 'R. Gondim, G. Guedes, E. Naziazeno, B. Mourão. UNICAMP/IMECC, Campinas, 79 pp. Notas do minicurso ministrado na VI Bienal da SBM.'
+meta.es = 'R. Gondim, G. Guedes, E. Naziazeno, B. Mourão. UNICAMP/IMECC, Campinas, 79 pp. Notas del minicurso impartido en la VI Bienal da SBM. En portugués.'
+meta.fr = 'R. Gondim, G. Guedes, E. Naziazeno, B. Mourão. UNICAMP/IMECC, Campinas, 79 pp. Notes du mini-cours donné à la VI Bienal da SBM. En portugais.'
+[[sections.groups.items.links]]
+label.en = 'Course notes (PDF)'
+label.pt = 'Notas do curso (PDF)'
+label.es = 'Notas del curso (PDF)'
+label.fr = 'Notes du cours (PDF)'
+url = 'https://www.univasf.edu.br/~felipe.wergete/ensino/profmat_arit/aritmetica_linear.pdf'
+
+[[sections.groups.items]]
+year = 'online'
+title = 'Análise combinatória e probabilidade: com aplicações no SageMath'
+meta.en = 'With R. Machado. Open online book. In Portuguese.'
+meta.pt = 'Com R. Machado. Livro aberto online.'
+meta.es = 'Con R. Machado. Libro abierto en línea. En portugués.'
+meta.fr = 'Avec R. Machado. Livre ouvert en ligne. En portugais.'
+[[sections.groups.items.links]]
+label = 'prof-ricardomachado.github.io/notas-combinatoria'
+url = 'https://prof-ricardomachado.github.io/notas-combinatoria/'
+
+[[sections.groups]]
+heading.en = 'Olympiad and expository writing'
+heading.pt = 'Textos olímpicos e de divulgação'
+heading.es = 'Textos olímpicos y de divulgación'
+heading.fr = 'Textes olympiques et de vulgarisation'
+
+[[sections.groups.items]]
+year = '2026'
+title = 'Contagem dupla: contando a mesma coisa de dois modos distintos e a beleza da matemática'
+meta.en = 'G. A. Guedes. <i>É Matemática, Oxente!</i> no. 40 (2026). In Portuguese.'
+meta.pt = 'G. A. Guedes. <i>É Matemática, Oxente!</i> no. 40 (2026).'
+meta.es = 'G. A. Guedes. <i>É Matemática, Oxente!</i> no. 40 (2026). En portugués.'
+meta.fr = 'G. A. Guedes. <i>É Matemática, Oxente!</i> no. 40 (2026). En portugais.'
+[[sections.groups.items.links]]
+label.en = 'Issue 40'
+label.pt = 'Edição 40'
+label.es = 'Número 40'
+label.fr = 'Numéro 40'
+url = 'https://ematematicaoxente.com.br/e-matematica-oxente-numero-40/'
+
+[[sections.groups.items]]
+year = '2026'
+title = 'Técnicas olímpicas em tabuleiros'
+meta.en = 'R. N. Machado, G. A. Guedes. <i>É Matemática, Oxente!</i> no. 38 (2026). In Portuguese.'
+meta.pt = 'R. N. Machado, G. A. Guedes. <i>É Matemática, Oxente!</i> no. 38 (2026).'
+meta.es = 'R. N. Machado, G. A. Guedes. <i>É Matemática, Oxente!</i> no. 38 (2026). En portugués.'
+meta.fr = 'R. N. Machado, G. A. Guedes. <i>É Matemática, Oxente!</i> no. 38 (2026). En portugais.'
+[[sections.groups.items.links]]
+label.en = 'Issue 38'
+label.pt = 'Edição 38'
+label.es = 'Número 38'
+label.fr = 'Numéro 38'
+url = 'https://ematematicaoxente.com.br/e-matematica-oxente-numero-38/'
+
+[[sections.groups.items]]
+year = '2023'
+title = 'Pareamento de Gauss e somas telescópicas'
+meta.en = 'G. Guedes, E. H. C. Lira. <i>Revista da Olimpíada</i> 18 (2023), 24–41. In Portuguese.'
+meta.pt = 'G. Guedes, E. H. C. Lira. <i>Revista da Olimpíada</i> 18 (2023), 24–41.'
+meta.es = 'G. Guedes, E. H. C. Lira. <i>Revista da Olimpíada</i> 18 (2023), 24–41. En portugués.'
+meta.fr = 'G. Guedes, E. H. C. Lira. <i>Revista da Olimpíada</i> 18 (2023), 24–41. En portugais.'
+[[sections.groups.items.links]]
+label = 'PDF'
+url = 'https://files.cercomp.ufg.br/weby/up/1170/o/Revista18_completa.pdf'
+
+[[sections.groups.items]]
+year = '2023'
+title = 'Progressão aritmética e triângulo aritmético de números ímpares'
+meta.en = 'G. A. Guedes, T. Y. Tanaka, P. H. S. Viltal. <i>É Matemática, Oxente!</i> (2023), 2–13. In Portuguese.'
+meta.pt = 'G. A. Guedes, T. Y. Tanaka, P. H. S. Viltal. <i>É Matemática, Oxente!</i> (2023), 2–13.'
+meta.es = 'G. A. Guedes, T. Y. Tanaka, P. H. S. Viltal. <i>É Matemática, Oxente!</i> (2023), 2–13. En portugués.'
+meta.fr = 'G. A. Guedes, T. Y. Tanaka, P. H. S. Viltal. <i>É Matemática, Oxente!</i> (2023), 2–13. En portugais.'
+[[sections.groups.items.links]]
+label.en = 'Journal archive'
+label.pt = 'Repositório do jornal'
+label.es = 'Archivo del periódico'
+label.fr = 'Archives du journal'
+url = 'https://ematematicaoxente.com.br/repositorio/'
+
+[[sections.groups.items]]
+year = '2021'
+title = 'Invariantes: uma pequena jornada'
+meta.en = 'G. A. Guedes. <i>É Matemática, Oxente!</i> (2021), 2–6. In Portuguese.'
+meta.pt = 'G. A. Guedes. <i>É Matemática, Oxente!</i> (2021), 2–6.'
+meta.es = 'G. A. Guedes. <i>É Matemática, Oxente!</i> (2021), 2–6. En portugués.'
+meta.fr = 'G. A. Guedes. <i>É Matemática, Oxente!</i> (2021), 2–6. En portugais.'
+[[sections.groups.items.links]]
+label.en = 'Journal archive'
+label.pt = 'Repositório do jornal'
+label.es = 'Archivo del periódico'
+label.fr = 'Archives du journal'
+url = 'https://ematematicaoxente.com.br/repositorio/'
+
+[[sections.groups.items]]
+year = '2017'
+title = 'Truque com as relações de Girard'
+meta.en = 'G. A. Guedes. <i>É Matemática, Oxente!</i> (2017), 1–4. In Portuguese.'
+meta.pt = 'G. A. Guedes. <i>É Matemática, Oxente!</i> (2017), 1–4.'
+meta.es = 'G. A. Guedes. <i>É Matemática, Oxente!</i> (2017), 1–4. En portugués.'
+meta.fr = 'G. A. Guedes. <i>É Matemática, Oxente!</i> (2017), 1–4. En portugais.'
+[[sections.groups.items.links]]
+label.en = 'Journal archive'
+label.pt = 'Repositório do jornal'
+label.es = 'Archivo del periódico'
+label.fr = 'Archives du journal'
+url = 'https://ematematicaoxente.com.br/repositorio/'
+
+[[sections.groups]]
+heading.en = 'Theses'
+heading.pt = 'Tese e dissertação'
+heading.es = 'Tesis'
+heading.fr = 'Thèse et mémoire'
+
+[[sections.groups.items]]
+year = '2014'
+title = 'Um estudo enumerativo em variedades simpléticas projetivas'
+meta.en = 'Ph.D. thesis, Universidade Federal de Pernambuco, Recife, 88 pp.'
+meta.pt = 'Tese de doutorado, Universidade Federal de Pernambuco, Recife, 88 pp.'
+meta.es = 'Tesis doctoral, Universidade Federal de Pernambuco, Recife, 88 pp.'
+meta.fr = 'Thèse de doctorat, Universidade Federal de Pernambuco, Recife, 88 p.'
+[[sections.groups.items.links]]
+label.en = 'Library record'
+label.pt = 'Registro na biblioteca'
+label.es = 'Registro en la biblioteca'
+label.fr = 'Notice de la bibliothèque'
+url = 'https://biblioteca.ufpe.br/acervo/346045/referencia'
+
+[[sections.groups.items]]
+year = '2009'
+title = 'A conjectura de Catalan após Mihailescu'
+meta.en = 'M.Sc. dissertation, Universidade Federal de Minas Gerais, Belo Horizonte.'
+meta.pt = 'Dissertação de mestrado, Universidade Federal de Minas Gerais, Belo Horizonte.'
+meta.es = 'Tesis de maestría, Universidade Federal de Minas Gerais, Belo Horizonte.'
+meta.fr = 'Mémoire de master, Universidade Federal de Minas Gerais, Belo Horizonte.'
+[[sections.groups.items.links]]
+label = 'PDF'
+url = 'https://www.mat.ufmg.br/posgrad/wp-content/uploads/TesesDissertacoes/Diss165.pdf'
+
+[[sections]]
+id = 'talks'
+heading.en = 'Selected short courses and talks'
+heading.pt = 'Minicursos e palestras selecionados'
+heading.es = 'Minicursos y charlas seleccionados'
+heading.fr = 'Mini-cours et exposés choisis'
+
+[[sections.items]]
+year = '2024'
+title = 'Propriedades elementares que caracterizam números primos'
+meta.en = 'Algebra seminar, Graduate Program in Mathematics, Universidade Federal de Uberlândia, 7 June 2024.'
+meta.pt = 'Palestra de Álgebra, Programa de Pós-Graduação em Matemática, Universidade Federal de Uberlândia, 7 de junho de 2024.'
+meta.es = 'Seminario de Álgebra, Programa de Posgrado en Matemática, Universidade Federal de Uberlândia, 7 de junio de 2024.'
+meta.fr = "Séminaire d'algèbre, Programme de troisième cycle en mathématiques, Universidade Federal de Uberlândia, 7 juin 2024."
+[[sections.items.links]]
+label.en = 'Seminar page'
+label.pt = 'Página do seminário'
+label.es = 'Página del seminario'
+label.fr = 'Page du séminaire'
+url = 'https://ppmat.ime.ufu.br/tags/palestra-de-algebra'
+
+[[sections.items]]
+year = '2023'
+title = 'Equações diofantinas e os McNuggets'
+meta.en = 'Talk.'
+meta.pt = 'Palestra.'
+meta.es = 'Charla.'
+meta.fr = 'Exposé.'
+
+[[sections.items]]
+year = '2021'
+title = 'Um passeio pelas olimpíadas de matemática e seus desdobramentos'
+meta.en = 'I Feira de Ciências e Tecnologia, Universidade de Pernambuco, Campus Mata Norte.'
+meta.pt = 'I Feira de Ciências e Tecnologia da UPE, Campus Mata Norte.'
+meta.es = 'I Feira de Ciências e Tecnologia, Universidade de Pernambuco, Campus Mata Norte.'
+meta.fr = 'I Feira de Ciências e Tecnologia, Universidade de Pernambuco, Campus Mata Norte.'
+
+[[sections.items]]
+year = '2021'
+title.en = 'Arithmetic module, teacher training course of the Olimpíada Pernambucana de Matemática'
+title.pt = 'Módulo de Aritmética, curso de capacitação de professores da Olimpíada Pernambucana de Matemática'
+title.es = 'Módulo de Aritmética, curso de capacitación de profesores de la Olimpíada Pernambucana de Matemática'
+title.fr = "Module d'arithmétique, formation des enseignants de l'Olimpíada Pernambucana de Matemática"
+meta.en = 'Short course.'
+meta.pt = 'Curso de curta duração.'
+meta.es = 'Minicurso.'
+meta.fr = 'Mini-cours.'
+
+[[sections.items]]
+year = '2018'
+title = 'The Catalan conjecture and a book of Ribenboim'
+meta.en = "Talk at <i>Algebra: celebrating Paulo Ribenboim's ninetieth birthday</i>, IME, Universidade de São Paulo, 26 October 2018."
+meta.pt = "Palestra no congresso <i>Algebra: celebrating Paulo Ribenboim's ninetieth birthday</i>, IME, Universidade de São Paulo, 26 de outubro de 2018."
+meta.es = "Charla en el congreso <i>Algebra: celebrating Paulo Ribenboim's ninetieth birthday</i>, IME, Universidade de São Paulo, 26 de octubre de 2018."
+meta.fr = '''Exposé au colloque <i>Algebra: celebrating Paulo Ribenboim's ninetieth birthday</i>, IME, Universidade de São Paulo, 26 octobre 2018.'''
+[[sections.items.links]]
+label.en = 'Slides (PDF)'
+label.pt = 'Slides (PDF)'
+label.es = 'Diapositivas (PDF)'
+label.fr = 'Transparents (PDF)'
+url = 'https://users.ime.usp.br/~eventoribenboim/GabrielGuedes.pdf'
+[[sections.items.links]]
+label.en = 'Conference page'
+label.pt = 'Página do evento'
+label.es = 'Página del congreso'
+label.fr = 'Page du colloque'
+url = 'https://users.ime.usp.br/~eventoribenboim/'
+
+[[sections.items]]
+year = '2017'
+title = 'Aniversário de 275 anos da vovó das conjecturas: a conjectura de Goldbach'
+meta.en = 'Conference talk, with M. A. Sobral F.'
+meta.pt = 'Comunicação em congresso, com M. A. Sobral F.'
+meta.es = 'Comunicación en congreso, con M. A. Sobral F.'
+meta.fr = 'Communication dans un congrès, avec M. A. Sobral F.'
+
+[[sections.items]]
+year = '2012'
+title = 'Aritmética linear'
+meta.en = 'Short course at the VI Bienal da SBM, with R. Gondim, E. Naziazeno and B. Mourão.'
+meta.pt = 'Minicurso na VI Bienal da SBM, com R. Gondim, E. Naziazeno e B. Mourão.'
+meta.es = 'Minicurso en la VI Bienal da SBM, con R. Gondim, E. Naziazeno y B. Mourão.'
+meta.fr = 'Mini-cours à la VI Bienal da SBM, avec R. Gondim, E. Naziazeno et B. Mourão.'
+[[sections.items.links]]
+label.en = 'Course notes (PDF)'
+label.pt = 'Notas do curso (PDF)'
+label.es = 'Notas del curso (PDF)'
+label.fr = 'Notes du cours (PDF)'
+url = 'https://www.univasf.edu.br/~felipe.wergete/ensino/profmat_arit/aritmetica_linear.pdf'
+
+[[sections.items]]
+year = '2008'
+title = 'O teorema de Thaine'
+meta = 'XX Escola de Álgebra.'
+
+[[sections.items]]
+year = '2006'
+title = 'Densidade de Schnirelmann, teorema de Mann e a conjectura de Goldbach'
+meta.en = 'Short course at the III Bienal da SBM, Goiânia, with E. S. G. Leandro.'
+meta.pt = 'Minicurso na III Bienal da SBM, Goiânia, com E. S. G. Leandro.'
+meta.es = 'Minicurso en la III Bienal da SBM, Goiânia, con E. S. G. Leandro.'
+meta.fr = 'Mini-cours à la III Bienal da SBM, Goiânia, avec E. S. G. Leandro.'
+
+[[sections]]
+id = 'outreach'
+heading.en = 'Olympiads and outreach'
+heading.pt = 'Olimpíadas e divulgação'
+heading.es = 'Olimpiadas y divulgación'
+heading.fr = 'Olympiades et vulgarisation'
+
+[[sections.paragraphs]]
+text.en = 'I founded <a href="https://ematematicaoxente.com.br/">É Matemática, Oxente!</a>, the olympiad mathematics newspaper of the Department of Mathematics at UFRPE (ISSN 2526-8651). It has been published since 2017 and reached its 40th issue in 2026, with short articles, problems and solutions for school students in Pernambuco and beyond.'
+text.pt = 'Fundei o <a href="https://ematematicaoxente.com.br/">É Matemática, Oxente!</a>, o jornal de matemática olímpica do Departamento de Matemática da UFRPE (ISSN 2526-8651). Ele circula desde 2017 e chegou à 40ª edição em 2026, com artigos curtos, problemas e soluções para estudantes de Pernambuco e de fora.'
+text.es = 'Fundé <a href="https://ematematicaoxente.com.br/">É Matemática, Oxente!</a>, el periódico de matemática olímpica del Departamento de Matemática de la UFRPE (ISSN 2526-8651). Se publica desde 2017 y llegó a su número 40 en 2026, con artículos breves, problemas y soluciones para estudiantes de Pernambuco y de otros lugares.'
+text.fr = '''J'ai fondé <a href="https://ematematicaoxente.com.br/">É Matemática, Oxente!</a>, le journal de mathématiques olympiques du Département de mathématiques de l'UFRPE (ISSN 2526-8651). Il paraît depuis 2017 et a atteint son 40<sup>e</sup> numéro en 2026, avec de courts articles, des problèmes et des solutions pour les élèves du Pernambouc et d'ailleurs.'''
+
+[[sections.paragraphs]]
+text.en = 'I also founded and organize the <a href="https://titasdamatematica.com.br/">Olimpíada Nacional Titãs da Matemática</a> (ONTM), a Brazilian mathematics olympiad, and I run the YouTube channel <a href="https://www.youtube.com/@olimpiadasdematematicanaativa">Matemática na Ativa</a>. Olympiad problems are where many of my research questions begin.'
+text.pt = 'Também sou fundador e organizador da <a href="https://titasdamatematica.com.br/">Olimpíada Nacional Titãs da Matemática</a> (ONTM) e mantenho o canal <a href="https://www.youtube.com/@olimpiadasdematematicanaativa">Matemática na Ativa</a> no YouTube. Muitas das minhas perguntas de pesquisa nascem de problemas olímpicos.'
+text.es = 'También fundé y organizo la <a href="https://titasdamatematica.com.br/">Olimpíada Nacional Titãs da Matemática</a> (ONTM), una olimpiada brasileña de matemática, y mantengo el canal de YouTube <a href="https://www.youtube.com/@olimpiadasdematematicanaativa">Matemática na Ativa</a>. Muchas de mis preguntas de investigación nacen de problemas olímpicos.'
+text.fr = '''J'ai aussi fondé et j'organise l'<a href="https://titasdamatematica.com.br/">Olimpíada Nacional Titãs da Matemática</a> (ONTM), une olympiade brésilienne de mathématiques, et j'anime la chaîne YouTube <a href="https://www.youtube.com/@olimpiadasdematematicanaativa">Matemática na Ativa</a>. Beaucoup de mes questions de recherche naissent de problèmes d'olympiades.'''
+
+[[sections]]
+id = 'service'
+heading.en = 'Service'
+heading.pt = 'Atuação'
+heading.es = 'Actividad académica'
+heading.fr = 'Activités'
+
+[[sections.paragraphs]]
+text.en = "Reviewer for zbMATH Open since 2026, and referee for <i>Professor de Matemática Online</i>. Advisor in the national professional master's program PROFMAT since 2012, with three master's dissertations and three undergraduate theses supervised at UFRPE."
+text.pt = 'Revisor da zbMATH Open desde 2026 e parecerista da <i>Professor de Matemática Online</i>. Professor e orientador do PROFMAT desde 2012, com três dissertações de mestrado e três trabalhos de conclusão de curso orientados na UFRPE.'
+text.es = 'Revisor de zbMATH Open desde 2026 y árbitro de <i>Professor de Matemática Online</i>. Profesor y director de tesis en la maestría profesional nacional PROFMAT desde 2012, con tres tesis de maestría y tres trabajos de fin de grado dirigidos en la UFRPE.'
+text.fr = "Rapporteur pour zbMATH Open depuis 2026 et évaluateur pour <i>Professor de Matemática Online</i>. Enseignant et directeur de mémoires dans le master professionnel national PROFMAT depuis 2012, avec trois mémoires de master et trois mémoires de licence encadrés à l'UFRPE."
+
+[[sections.paragraphs]]
+text.en = 'Collaborator of the Brazilian public-school olympiad OBMEP since 2011. I coordinated its OBMEP na Escola program at UFRPE from 2015 to 2022, and organized the XII Semana da Matemática da UFRPE in 2015.'
+text.pt = 'Colaborador da OBMEP desde 2011. Coordenei o programa OBMEP na Escola na UFRPE de 2015 a 2022 e organizei a XII Semana da Matemática da UFRPE em 2015.'
+text.es = 'Colaborador de la OBMEP, la olimpiada brasileña de matemática de las escuelas públicas, desde 2011. Coordiné su programa OBMEP na Escola en la UFRPE de 2015 a 2022 y organicé la XII Semana da Matemática da UFRPE en 2015.'
+text.fr = "Collaborateur de l'OBMEP, l'olympiade brésilienne de mathématiques des écoles publiques, depuis 2011. J'ai coordonné son programme OBMEP na Escola à l'UFRPE de 2015 à 2022 et organisé la XII Semana da Matemática da UFRPE en 2015."
+
+[footer]
+text.en = 'Departamento de Matemática, UFRPE, Recife, PE, Brazil'
+text.pt = 'Departamento de Matemática, UFRPE, Recife, PE, Brasil'
+text.es = 'Departamento de Matemática, UFRPE, Recife, PE, Brasil'
+text.fr = 'Departamento de Matemática, UFRPE, Recife, PE, Brésil'
