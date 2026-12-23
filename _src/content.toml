@@ -410,6 +410,19 @@ label = 'PDF'
 url = 'https://www.mat.ufmg.br/posgrad/wp-content/uploads/TesesDissertacoes/Diss165.pdf'
 
 [[sections]]
+id = 'news'
+heading.en = 'News and media coverage'
+heading.pt = 'Notícias e repercussão científica'
+heading.es = 'Noticias y cobertura en prensa'
+heading.fr = 'Actualités et revue de presse'
+
+[[sections.paragraphs]]
+text.en = '<time datetime="2026-12-21">21 December 2026</time> · <a href="https://theprimary.com/science/2026-12-21/involutive-varieties-cones-symplectic-polarity" hreflang="en"><i lang="en">The Primary</i></a> covered my research on hypersurfaces containing involutive cones. <a href="https://arxiv.org/abs/2609.19427">Preprint on arXiv</a>.'
+text.pt = '<time datetime="2026-12-21">21 de dezembro de 2026</time> · <a href="https://theprimary.com/science/2026-12-21/involutive-varieties-cones-symplectic-polarity" hreflang="en"><i lang="en">The Primary</i></a> publicou uma reportagem sobre minha pesquisa a respeito de hipersuperfícies que contêm cones involutivos. <a href="https://arxiv.org/abs/2609.19427">Preprint no arXiv</a>.'
+text.es = '<time datetime="2026-12-21">21 de diciembre de 2026</time> · <a href="https://theprimary.com/science/2026-12-21/involutive-varieties-cones-symplectic-polarity" hreflang="en"><i lang="en">The Primary</i></a> publicó un reportaje sobre mi investigación acerca de las hipersuperficies que contienen conos involutivos. <a href="https://arxiv.org/abs/2609.19427">Preprint en arXiv</a>.'
+text.fr = '<time datetime="2026-12-21">21 décembre 2026</time> · <a href="https://theprimary.com/science/2026-12-21/involutive-varieties-cones-symplectic-polarity" hreflang="en"><i lang="en">The Primary</i></a> a consacré un article à mes recherches sur les hypersurfaces contenant des cônes involutifs. <a href="https://arxiv.org/abs/2609.19427">Prépublication sur arXiv</a>.'
+
+[[sections]]
 id = 'talks'
 heading.en = 'Selected short courses and talks'
 heading.pt = 'Minicursos e palestras selecionados'
@@ -520,10 +533,10 @@ heading.es = 'Olimpiadas y divulgación'
 heading.fr = 'Olympiades et vulgarisation'
 
 [[sections.paragraphs]]
-text.en = 'I founded <a href="https://ematematicaoxente.com.br/">É Matemática, Oxente!</a>, the olympiad mathematics newspaper of the Department of Mathematics at UFRPE (ISSN 2526-8651). It has been published since 2017 and reached its 40th issue in 2026, with short articles, problems and solutions for school students in Pernambuco and beyond.'
-text.pt = 'Fundei o <a href="https://ematematicaoxente.com.br/">É Matemática, Oxente!</a>, o jornal de matemática olímpica do Departamento de Matemática da UFRPE (ISSN 2526-8651). Ele circula desde 2017 e chegou à 40ª edição em 2026, com artigos curtos, problemas e soluções para estudantes de Pernambuco e de fora.'
-text.es = 'Fundé <a href="https://ematematicaoxente.com.br/">É Matemática, Oxente!</a>, el periódico de matemática olímpica del Departamento de Matemática de la UFRPE (ISSN 2526-8651). Se publica desde 2017 y llegó a su número 40 en 2026, con artículos breves, problemas y soluciones para estudiantes de Pernambuco y de otros lugares.'
-text.fr = '''J'ai fondé <a href="https://ematematicaoxente.com.br/">É Matemática, Oxente!</a>, le journal de mathématiques olympiques du Département de mathématiques de l'UFRPE (ISSN 2526-8651). Il paraît depuis 2017 et a atteint son 40<sup>e</sup> numéro en 2026, avec de courts articles, des problèmes et des solutions pour les élèves du Pernambouc et d'ailleurs.'''
+text.en = 'I founded <a href="https://ematematicaoxente.com.br/">É Matemática, Oxente!</a>, the olympiad mathematics newspaper of the Department of Mathematics at UFRPE (ISSN 2526-8651). It has been published since 2017 and reached its 41st issue in 2026, with short articles, problems and solutions for school students in Pernambuco and beyond.'
+text.pt = 'Fundei o <a href="https://ematematicaoxente.com.br/">É Matemática, Oxente!</a>, o jornal de matemática olímpica do Departamento de Matemática da UFRPE (ISSN 2526-8651). Ele circula desde 2017 e chegou à 41ª edição em 2026, com artigos curtos, problemas e soluções para estudantes de Pernambuco e de fora.'
+text.es = 'Fundé <a href="https://ematematicaoxente.com.br/">É Matemática, Oxente!</a>, el periódico de matemática olímpica del Departamento de Matemática de la UFRPE (ISSN 2526-8651). Se publica desde 2017 y llegó a su número 41 en 2026, con artículos breves, problemas y soluciones para estudiantes de Pernambuco y de otros lugares.'
+text.fr = '''J'ai fondé <a href="https://ematematicaoxente.com.br/">É Matemática, Oxente!</a>, le journal de mathématiques olympiques du Département de mathématiques de l'UFRPE (ISSN 2526-8651). Il paraît depuis 2017 et a atteint son 41<sup>e</sup> numéro en 2026, avec de courts articles, des problèmes et des solutions pour les élèves du Pernambouc et d'ailleurs.'''
 
 [[sections.paragraphs]]
 text.en = 'I also founded and organize the <a href="https://titasdamatematica.com.br/">Olimpíada Nacional Titãs da Matemática</a> (ONTM), a Brazilian mathematics olympiad, and I run the YouTube channel <a href="https://www.youtube.com/@olimpiadasdematematicanaativa">Matemática na Ativa</a>. Olympiad problems are where many of my research questions begin.'
