@@ -45,6 +45,11 @@ label = '0009-0008-8793-5250'
 url = 'https://orcid.org/0009-0008-8793-5250'
 
 [[identity.profiles]]
+key = 'OpenAlex'
+label = 'A5012592502'
+url = 'https://openalex.org/A5012592502'
+
+[[identity.profiles]]
 key = 'Scholar'
 label = 'XVkKvGEAAAAJ'
 url = 'https://scholar.google.com/citations?user=XVkKvGEAAAAJ'
@@ -222,6 +227,17 @@ heading.es = 'Artículos en revistas'
 heading.fr = 'Articles de revues'
 
 [[sections.groups.items]]
+year = '2025'
+title = 'O Princípio da Inclusão-Exclusão, pensamento computacional e implementações em SageMath'
+meta.en = 'R. N. Machado Junior, G. A. Guedes. <i>Professor de Matemática Online</i> 13 (2025), no. 4, 459–478. In Portuguese.'
+meta.pt = 'R. N. Machado Junior, G. A. Guedes. <i>Professor de Matemática Online</i> 13 (2025), n. 4, 459–478.'
+meta.es = 'R. N. Machado Junior, G. A. Guedes. <i>Professor de Matemática Online</i> 13 (2025), n.º 4, 459–478. En portugués.'
+meta.fr = 'R. N. Machado Junior, G. A. Guedes. <i>Professor de Matemática Online</i> 13 (2025), nº 4, 459–478. En portugais.'
+[[sections.groups.items.links]]
+label = 'doi:10.21711/2319023x2025/pmo1333'
+url = 'https://doi.org/10.21711/2319023x2025/pmo1333'
+
+[[sections.groups.items]]
 year = '2023'
 title = 'Perfect numbers, Wieferich primes and the solutions of <span class="binom"><span>2n</span><span>n</span></span> ≡ 2<sup>n</sup> (mod n)'
 meta = 'G. Guedes, R. Machado. <i>Notes on Number Theory and Discrete Mathematics</i> 29 (2023), no. 4, 705–712.'
@@ -243,6 +259,9 @@ meta.pt = 'R. N. Machado Junior, G. A. Guedes. <i>Revista Sergipana de Matemáti
 meta.es = 'R. N. Machado Junior, G. A. Guedes. <i>Revista Sergipana de Matemática e Educação Matemática</i> 8 (2023), 1–36. En portugués.'
 meta.fr = 'R. N. Machado Junior, G. A. Guedes. <i>Revista Sergipana de Matemática e Educação Matemática</i> 8 (2023), 1–36. En portugais.'
 [[sections.groups.items.links]]
+label = 'doi:10.34179/revisem.v8i1.17581'
+url = 'https://doi.org/10.34179/revisem.v8i1.17581'
+[[sections.groups.items.links]]
 label = 'PDF'
 url = 'https://funes.uniandes.edu.co/wp-content/uploads/tainacan-items/32454/1597430/1795154566466442_Machado2023Polinomios.pdf'
 
@@ -254,11 +273,11 @@ meta.pt = 'G. A. Guedes, R. N. Machado Junior. <i>Professor de Matemática Onlin
 meta.es = 'G. A. Guedes, R. N. Machado Junior. <i>Professor de Matemática Online</i> 11 (2023), no. 1, 175–193. Republicado como capítulo en <i>Educação Matemática: tópicos atuais em pesquisa</i>, vol. 2, Editora Científica Digital, 2024, 118–143. En portugués.'
 meta.fr = 'G. A. Guedes, R. N. Machado Junior. <i>Professor de Matemática Online</i> 11 (2023), no. 1, 175–193. Repris comme chapitre dans <i>Educação Matemática: tópicos atuais em pesquisa</i>, vol. 2, Editora Científica Digital, 2024, 118–143. En portugais.'
 [[sections.groups.items.links]]
-label.en = 'PMO, volume 11'
-label.pt = 'PMO, volume 11'
-label.es = 'PMO, volumen 11'
-label.fr = 'PMO, volume 11'
-url = 'https://pmo.sbm.org.br/volumes-anteriores/'
+label = 'doi:10.21711/2319023x2023/pmo1110'
+url = 'https://doi.org/10.21711/2319023x2023/pmo1110'
+[[sections.groups.items.links]]
+label = 'doi:10.37885/240316031'
+url = 'https://doi.org/10.37885/240316031'
 
 [[sections.groups]]
 heading.en = 'Books and lecture notes'
@@ -339,16 +358,13 @@ url = 'https://files.cercomp.ufg.br/weby/up/1170/o/Revista18_completa.pdf'
 [[sections.groups.items]]
 year = '2023'
 title = 'Progressão aritmética e triângulo aritmético de números ímpares'
-meta.en = 'G. A. Guedes, T. Y. Tanaka, P. H. S. Viltal. <i>É Matemática, Oxente!</i> (2023), 2–13. In Portuguese.'
-meta.pt = 'G. A. Guedes, T. Y. Tanaka, P. H. S. Viltal. <i>É Matemática, Oxente!</i> (2023), 2–13.'
-meta.es = 'G. A. Guedes, T. Y. Tanaka, P. H. S. Viltal. <i>É Matemática, Oxente!</i> (2023), 2–13. En portugués.'
-meta.fr = 'G. A. Guedes, T. Y. Tanaka, P. H. S. Viltal. <i>É Matemática, Oxente!</i> (2023), 2–13. En portugais.'
+meta.en = 'P. H. S. Vital, T. Y. Tanaka, G. A. Guedes. <i>É Matemática, Oxente!</i> (2023), 2–13. In Portuguese.'
+meta.pt = 'P. H. S. Vital, T. Y. Tanaka, G. A. Guedes. <i>É Matemática, Oxente!</i> (2023), 2–13.'
+meta.es = 'P. H. S. Vital, T. Y. Tanaka, G. A. Guedes. <i>É Matemática, Oxente!</i> (2023), 2–13. En portugués.'
+meta.fr = 'P. H. S. Vital, T. Y. Tanaka, G. A. Guedes. <i>É Matemática, Oxente!</i> (2023), 2–13. En portugais.'
 [[sections.groups.items.links]]
-label.en = 'Journal archive'
-label.pt = 'Repositório do jornal'
-label.es = 'Archivo del periódico'
-label.fr = 'Archives du journal'
-url = 'https://ematematicaoxente.com.br/repositorio/'
+label = 'PDF'
+url = 'https://ematematicaoxente.com.br/wp-content/uploads/2023/07/27_edicao_do_jornal_oxente_v3.pdf#page=2'
 
 [[sections.groups.items]]
 year = '2021'
